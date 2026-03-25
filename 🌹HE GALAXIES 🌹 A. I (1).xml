@@ -202,7 +202,7 @@
           </block>
         </value>
         <value name="PREDICTION">
-          <shadow type="math_number_positive_(x)" id="|2GVol-(x)i%iF`yWs|qY'@'">
+          <shadow type="math_number_positive" id="|2GVol-(x)i%iF`yWs|qY'@'">
             <field name="NUM">1</field>
           </shadow>
           <block type="logic_ternary" id="M6(x)%`^}|]/A9;D7u6o8X">
