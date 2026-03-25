@@ -3,7 +3,7 @@
     <variable id="6dQ4tsj$@`vWpu;:2{K=">Stake</variable>
     <variable id="!P]:?:q)?v?}qINF%J42">Win Stake</variable>
     <variable id="`=|V?TV%1c6]^Pvh=CK/">Loss</variable>
-    <variable id="%!I0U96`y@CgR1+?t%!B">text1</variable>
+    <variable id="%!I0U35.6`y@CgR1+?t%!B">text1</variable>
     <variable id="GvAW)d/]|TZ`7n.Wl_)9">list</variable>
     <variable id="ocnu!b|?s|g8B97^,]MC">text2</variable>
     <variable id="VLnpGE[SS91QVvNgBt?_">text4</variable>
@@ -22,7 +22,7 @@
         <field name="SUBMARKET_LIST">jump_index</field>
         <field name="SYMBOL_LIST">JD25</field>
         <next>
-          <block type="trade_definition_tradetype" id="w@_|}ogx*W^M:NT]4Vwi" deletable="false" movable="false">
+          <block type="trade_definition_tradetype" id="w(x)_|}ogx*W^M:NT](x)Vwi" deletable="false" movable="false">
             <field name="TRADETYPECAT_LIST">digits</field>
             <field name="TRADETYPE_LIST">overunder</field>
             <next>
@@ -32,7 +32,7 @@
                   <block type="trade_definition_candleinterval" id="gHBINc}!xZz`6`8.nLxM" deletable="false" movable="false">
                     <field name="CANDLEINTERVAL_LIST">120</field>
                     <next>
-                      <block type="trade_definition_restartbuysell" id="n9V[;xL?$.S07NWG}{Mf" deletable="false" movable="false">
+                      <block type="trade_definition_restartbuysell" id="n(x)V[;xL?$.S07NWG}{Mf" deletable="false" movable="false">
                         <field name="TIME_MACHINE_ENABLED">FALSE</field>
                         <next>
                           <block type="trade_definition_restartonerror" id="P%$Hm|q04eWig36R0zns" deletable="false" movable="false">
@@ -51,7 +51,7 @@
     </statement>
     <statement name="INITIALIZATION">
       <block type="variables_set" id="=/n0|xf`1od|u|;`F.j,">
-        <field name="VAR" id="9dQ4tsj$@`vWpu;:2{K=(x)">Stake</field>
+        <field name="VAR" id="3dQ4tsj$@`vWpu;:2{K=(x)">Stake</field>
         <value name="VALUE">
           <block type="math_number" id="/_4IVxp|WYyccgN+pOKk">
             <field name="NUM">2</field>
@@ -93,7 +93,7 @@
                               </block>
                             </value>
                             <next>
-                              <block type="text_join" id="n7#$yX8001F2w}]LLb:=" collapsed="true">
+                              <block type="text_join" id="n7#$yX1040F2w}]LLb:=" collapsed="true">
                                 <field name="VARIABLE" id="GU5l(||rz#KS6V#IU]]l">text</field>
                                 <statement name="STACK">
                                   <block type="text_statement" id="7%HT).O09kiajDEGV`W~">
@@ -202,7 +202,7 @@
           </block>
         </value>
         <value name="PREDICTION">
-          <shadow type="math_number_positive" id="|2GVol-8i%iF`yWs|qY5">
+          <shadow type="math_number_positive_(x)" id="|2GVol-(x)i%iF`yWs|qY'@'">
             <field name="NUM">1</field>
           </shadow>
           <block type="logic_ternary" id="M6(x)%`^}|]/A9;D7u6o8X">
@@ -215,7 +215,7 @@
                   </block>
                 </value>
                 <value name="B">
-                  <block type="math_constant" id="09*v%A7Y*RCy5XKJsJJI" collapsed="true">
+                  <block type="math_constant" id="1(x)*v%A7Y*RCy2XKJsYI" collapsed="true">
                     <field name="CONSTANT">SQRT1_2</field>
                   </block>
                 </value>
@@ -376,20 +376,20 @@
               </block>
             </value>
             <statement name="DO0">
-              <block type="controls_if" id="8_9`U~^(873CI=)-dFu6" collapsed="true">
+              <block type="controls_if" id="3_3`U~^(873CI=)-dFu6" collapsed="true">
                 <mutation xmlns="http://www.w3.org/1999/xhtml" else="1"></mutation>
                 <value name="IF0">
-                  <block type="logic_operation" id="l|G7Oa!BalDR}-b9hOGZ">
+                  <block type="logic_operation" id="l|G7Oa!BalDR}-b4hOYZ">
                     <field name="OP">AND</field>
                     <value name="A">
-                      <block type="math_number_property" id="r9qngeRsE?L0=`S52#l?">
+                      <block type="math_number_property" id="r9qngeRsE?L0=`S82#4?">
                         <mutation xmlns="http://www.w3.org/1999/xhtml" divisor_input="false"></mutation>
                         <field name="PROPERTY">NEGATIVE</field>
                         <value name="NUMBER_TO_CHECK">
                           <shadow type="math_number" id="bamg[$?J|g6.=jn?pf-t">
                             <field name="NUM">0</field>
                           </shadow>
-                          <block type="total_profit" id="P^Expm+Qt6=~:~RwMV+t"></block>
+                          <block type="total_profit" id="P^Expm+(x)=~:~RwMV+t"></block>
                         </value>
                       </block>
                     </value>
@@ -397,7 +397,7 @@
                       <block type="logic_compare" id="oStW5+U/m0Loxz*z??#1">
                         <field name="OP">GTE</field>
                         <value name="A">
-                          <block type="math_single" id="9TM%RVO;7],@:lxK:K8k">
+                          <block type="math_multiple" id="2TM%RVO;7],@:lxK:K8k">
                             <field name="OP">ABS</field>
                             <value name="NUM">
                               <shadow type="math_number" id="H(d+:CH{VVw!tbF@nyKv">
@@ -774,7 +774,7 @@
                               </shadow>
                             </value>
                             <next>
-                              <block type="purchase" id="z_[-OyQYnwe.dH0M+7_M">
+                              <block type="purchase" id="z_[-OyQYnwe.dH0M+r_M">
                                 <field name="PURCHASE_LIST">DIGITUNDER</field>
                               </block>
                             </next>
@@ -825,14 +825,14 @@
                               </shadow>
                             </value>
                             <next>
-                              <block type="purchase" id="jR/:xy2A--8T--?h[~9E">
+                              <block type="purchase" id="jR/:xy2A--(x)--?h[~2Y">
                                 <field name="PURCHASE_LIST">DIGITOVER</field>
                               </block>
                             </next>
                           </block>
                         </statement>
                         <statement name="ELSE">
-                          <block type="purchase" id="eG|4gpE-3joMa)8R.yaH">
+                          <block type="purchase" id="(x)G|4gpE-3joMa)8R.yaH">
                             <field name="PURCHASE_LIST">DIGITOVER</field>
                           </block>
                         </statement>
