@@ -11,6 +11,8 @@
     <variable id="#nKyoAm=Zh-Afx.zUa%f">Trend List</variable>
     <variable id=":Fbza.{0*q*jalJ+tc#.">Expected Profit</variable>
     <variable id="BTQ{$u318X:bRnhP(mQ9">Stop Loss</variable>
+    <variable id="entry_previous_extreme">Previous Extreme</variable>
+    <variable id="entry_current_extreme">Current Extreme</variable>
     <variable id="({5hxMh`}G;{b{b5J.r+">text3</variable>
     <variable id="JHaSo,NkV;y8}MQlb08z">text5</variable>
     <variable id="GU5l(||rz#KS6V#IU]]l">text</variable>
@@ -51,7 +53,7 @@
     </statement>
     <statement name="INITIALIZATION">
       <block type="variables_set" id="=/n0|xf`1od|u|;`F.j,">
-        <field name="VAR" id="3dQ4tsj$@`vWpu;:2{K=(x)">Stake</field>
+        <field name="VAR" id="6dQ4tsj$@`vWpu;:2{K=">Stake</field>
         <value name="VALUE">
           <block type="math_number" id="/_4IVxp|WYyccgN+pOKk">
             <field name="NUM">2</field>
@@ -93,31 +95,39 @@
                               </block>
                             </value>
                             <next>
-                              <block type="text_join" id="n7#$yX1040F2w}]LLb:=" collapsed="true">
-                                <field name="VARIABLE" id="GU5l(||rz#KS6V#IU]]l">text</field>
-                                <statement name="STACK">
-                                  <block type="text_statement" id="7%HT).O09kiajDEGV`W~">
-                                    <value name="TEXT">
-                                      <shadow type="text" id="VVf20k]j~LQ5oM((0wv.">
-                                        <field name="TEXT"></field>
-                                      </shadow>
-                                      <block type="text" id="Us.5K@}ZEUNjNWw=/0C9">
-                                        <field name="TEXT">Øchiengke🌹</field>
-                                      </block>
-                                    </value>
-                                    <next>
-                                      <block type="text_statement" id="3+$!t8]b`23J0J%8bA$$" collapsed="true">
+                              <block type="variables_set" id="entry-init-previous">
+                                <field name="VAR" id="entry_previous_extreme">Previous Extreme</field>
+                                <value name="VALUE">
+                                  <block type="logic_boolean" id="entry-init-previous-false">
+                                    <field name="BOOL">FALSE</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="text_join" id="n7#$yX1040F2w}]LLb:=" collapsed="true">
+                                    <field name="VARIABLE" id="GU5l(||rz#KS6V#IU]]l">text</field>
+                                    <statement name="STACK">
+                                      <block type="text_statement" id="7%HT).O09kiajDEGV`W~">
                                         <value name="TEXT">
-                                          <shadow type="text" id="eU2WK-z;{D:VXDC,N_vM">
+                                          <shadow type="text" id="VVf20k]j~LQ5oM((0wv.">
                                             <field name="TEXT"></field>
                                           </shadow>
-                                          <block type="variables_get" id="#iky(9Uq]AETa~%#2xLw">
-                                            <field name="VAR" id=":Fbza.{0*q*jalJ+tc#.">Expected Profit</field>
+                                          <block type="text" id="Us.5K@}ZEUNjNWw=/0C9">
+                                            <field name="TEXT">Øchiengke🌹</field>
                                           </block>
                                         </value>
                                         <next>
-                                          <block type="text_statement" id="t}/%P0BG_7^lb4]W@KHo" collapsed="true">
+                                          <block type="text_statement" id="3+$!t8]b`23J0J%8bA$$" collapsed="true">
                                             <value name="TEXT">
+                                              <shadow type="text" id="eU2WK-z;{D:VXDC,N_vM">
+                                                <field name="TEXT"></field>
+                                              </shadow>
+                                              <block type="variables_get" id="#iky(9Uq]AETa~%#2xLw">
+                                                <field name="VAR" id=":Fbza.{0*q*jalJ+tc#.">Expected Profit</field>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="text_statement" id="t}/%P0BG_7^lb4]W@KHo" collapsed="true">
+                                                <value name="TEXT">
                                               <shadow type="text" id="tWpBeM_{z[{Wu^td!_JM">
                                                 <field name="TEXT"></field>
                                               </shadow>
@@ -180,6 +190,8 @@
           </block>
         </next>
       </block>
+        </next>
+      </block>
     </statement>
     <statement name="SUBMARKET">
       <block type="trade_definition_tradeoptions" id="J[DemL[:apI2c(x),F^mlAI">
@@ -198,7 +210,7 @@
             <field name="NUM">1</field>
           </shadow>
           <block type="variables_get" id="*ANR)l#lCUQ/8j6-i5xY">
-            <field name="VAR" id="9dQ4tsj$@`vWpu;:2{K=">Stake</field>
+            <field name="VAR" id="6dQ4tsj$@`vWpu;:2{K=">Stake</field>
           </block>
         </value>
         <value name="PREDICTION">
@@ -271,7 +283,7 @@
         </value>
         <statement name="DO0">
           <block type="variables_set" id="J5JJPH{wQ7i]%P:}SIRm">
-            <field name="VAR" id="9dQ4tsj$@`vWpu;:2{K=">Stake</field>
+            <field name="VAR" id="6dQ4tsj$@`vWpu;:2{K=">Stake</field>
             <value name="VALUE">
               <block type="variables_get" id="?Puu!v{9u{^_%oXnppfv" collapsed="true">
                 <field name="VAR" id="!P]:?:q)?v?}qINF%J42">Win Stake</field>
@@ -334,31 +346,10 @@
                 </value>
                 <statement name="DO0">
                   <block type="variables_set" id="I~J7*#jOMbznJ0v3b-;H">
-                    <field name="VAR" id="9dQ4tsj$@`vWpu;:2{K=">Stake</field>
+                    <field name="VAR" id="6dQ4tsj$@`vWpu;:2{K=">Stake</field>
                     <value name="VALUE">
-                      <block type="math_arithmetic" id="DANryu@nqYt-UB$lC~[F">
-                        <field name="OP">MULTIPLY</field>
-                        <value name="A">
-                          <shadow type="math_number" id="].kp$EIPmp5%}{~UjD,f">
-                            <field name="NUM">1</field>
-                          </shadow>
-                          <block type="math_single" id="P`hbUM,|}_@!Im/GKsIR">
-                            <field name="OP">ABS</field>
-                            <value name="NUM">
-                              <shadow type="math_number" id="#m:B9)O0:#9lqVF%q}$o">
-                                <field name="NUM">9</field>
-                              </shadow>
-                              <block type="read_details" id="NQ{ze9ao]TMFWv##{kIu">
-                                <field name="DETAIL_INDEX">4</field>
-                              </block>
-                            </value>
-                          </block>
-                        </value>
-                        <value name="B">
-                          <shadow type="math_number" id="=elwPk@^-a{C_Q)4{#N6">
-                            <field name="NUM">2.1</field>
-                          </shadow>
-                        </value>
+                      <block type="variables_get" id="stake-reset-to-base">
+                        <field name="VAR" id="!P]:?:q)?v?}qINF%J42">Win Stake</field>
                       </block>
                     </value>
                   </block>
@@ -636,7 +627,7 @@
         </value>
         <next>
           <block type="text_join" id=")[bxCxSR`K}++}B2G(O~" collapsed="true">
-            <field name="VARIABLE" id="%!I0U96`y@CgR1+?t%!B">text1</field>
+            <field name="VARIABLE" id="%!I0U35.6`y@CgR1+?t%!B">text1</field>
             <statement name="STACK">
               <block type="text_statement" id="bY]uu9R*(.LTbh`Bp5UY">
                 <value name="TEXT">
@@ -668,7 +659,7 @@
                     <field name="TEXT">[Optimus Binary Traders]</field>
                   </shadow>
                   <block type="variables_get" id="LgjnN{H+]zco,:ubvA6g">
-                    <field name="VAR" id="%!I0U96`y@CgR1+?t%!B">text1</field>
+                    <field name="VAR" id="%!I0U35.6`y@CgR1+?t%!B">text1</field>
                   </block>
                 </value>
                 <next>
@@ -678,7 +669,67 @@
                       <block type="tick" id="0eJd[1bNmM4TQLtS{Gtx" collapsed="true"></block>
                     </value>
                     <next>
-                      <block type="controls_if" id="n{s@YO4;ARjGD9v,%m=R" collapsed="true">
+                      <block type="variables_set" id="entry-set-current-extreme">
+                        <field name="VAR" id="entry_current_extreme">Current Extreme</field>
+                        <value name="VALUE">
+                          <block type="logic_operation" id="entry-current-extreme-or">
+                            <field name="OP">OR</field>
+                            <value name="A">
+                              <block type="logic_compare" id="entry-current-extreme-low">
+                                <field name="OP">LTE</field>
+                                <value name="A">
+                                  <block type="tick" id="entry-current-tick-low"></block>
+                                </value>
+                                <value name="B">
+                                  <block type="math_number" id="entry-extreme-low-bound">
+                                    <field name="NUM">1</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="logic_compare" id="entry-current-extreme-high">
+                                <field name="OP">GTE</field>
+                                <value name="A">
+                                  <block type="tick" id="entry-current-tick-high"></block>
+                                </value>
+                                <value name="B">
+                                  <block type="math_number" id="entry-extreme-high-bound">
+                                    <field name="NUM">8</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="controls_if" id="entry-extreme-gate">
+                            <mutation xmlns="http://www.w3.org/1999/xhtml" else="1"></mutation>
+                            <value name="IF0">
+                              <block type="logic_operation" id="entry-extreme-confirmed">
+                                <field name="OP">AND</field>
+                                <value name="A">
+                                  <block type="variables_get" id="entry-current-extreme-get">
+                                    <field name="VAR" id="entry_current_extreme">Current Extreme</field>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="variables_get" id="entry-previous-extreme-get">
+                                    <field name="VAR" id="entry_previous_extreme">Previous Extreme</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="variables_set" id="entry-reset-extreme-streak">
+                                <field name="VAR" id="entry_previous_extreme">Previous Extreme</field>
+                                <value name="VALUE">
+                                  <block type="logic_boolean" id="entry-reset-extreme-false">
+                                    <field name="BOOL">FALSE</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="controls_if" id="n{s@YO4;ARjGD9v,%m=R" collapsed="true">
                         <mutation xmlns="http://www.w3.org/1999/xhtml" elseif="2" else="1"></mutation>
                         <value name="IF0">
                           <block type="logic_operation" id="|N9z,IUZ`p:~@F-h+vk3">
@@ -839,12 +890,28 @@
                       </block>
                     </next>
                   </block>
+                            </statement>
+                            <statement name="ELSE">
+                              <block type="variables_set" id="entry-remember-extreme">
+                                <field name="VAR" id="entry_previous_extreme">Previous Extreme</field>
+                                <value name="VALUE">
+                                  <block type="variables_get" id="entry-current-extreme-copy">
+                                    <field name="VAR" id="entry_current_extreme">Current Extreme</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </statement>
+                          </block>
+                        </next>
+                      </block>
                 </next>
               </block>
             </next>
           </block>
         </next>
       </block>
+    </next>
+  </block>
     </statement>
   </block>
 </xml>
